@@ -9,5 +9,17 @@
  * @returns {number}
  */
 module.exports.maxCommonSub = function maxCommonSub(str1, str2) {
-  throw new Error('Not implemented'); // remove me and write a solution
-};
+   let max = '';
+
+  for (let i = 0; i < str1.length; i++) {
+    for (let k = i + 1; k <= str1.length; k++) {
+      const subString = str1.slice(i, k);
+      if (str2.includes(subString) && subString.length > max.length) {
+        max = subString;
+      }
+    }
+  }
+
+  return max;
+}
+//7/7

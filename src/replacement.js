@@ -8,5 +8,12 @@
  * @returns {Array<number>}
  */
 module.exports.replacement = function replacement(arr) {
-  throw new Error('Not implemented'); // remove me and write a solution
+   return arr.map(num => {
+    const digits = Math.abs(num).toString().length;
+    if (digits === 1) return 1;
+    if (digits === 2) return 2;
+    if (digits === 3) return 3;
+    else return 4;
+  });
 };
+//5/5

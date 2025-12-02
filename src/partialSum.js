@@ -12,5 +12,14 @@
  * @returns {Object}
  */
 module.exports.partialSum = function partialSum(arr) {
-  throw new Error('Not implemented'); // remove me and write a solution
+  const result = [0]; 
+  let sum = 0;
+
+  for (let num of arr) {
+    sum += num;
+    result.push(sum);
+  }
+
+  return result;
 };
+//0/7

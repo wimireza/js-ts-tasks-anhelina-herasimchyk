@@ -7,5 +7,9 @@
  * @returns {number}
  */
 module.exports.getDistance = function getDistance(firstPoint, secondPoint) {
+  const dx = firstPoint.X - secondPoint.X;
+  const dy = firstPoint.Y - secondPoint.Y;
+  const distance = Math.sqrt(dx * dx + dy * dy);
+  return Number(distance.toFixed(2));
+}
 
-};
