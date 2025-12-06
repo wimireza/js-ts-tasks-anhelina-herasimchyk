@@ -23,5 +23,9 @@
  * @returns {function}
  */
 module.exports.payments = function payments(TestUtils) {
-  throw new Error('Not implemented'); // remove this line and create your solution
+ return function payments(income, debts) {
+    const allIncome = TestUtils.sumAllObjectProperties.call(income);
+    const allDebts = TestUtils.sumAllObjectProperties.call(debts);
+    return allIncome - allDebts;
+  }
 };

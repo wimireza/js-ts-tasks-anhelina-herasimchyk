@@ -11,7 +11,19 @@
  *
  * @param {{ isPalindrome: function() }} TestUtils
  * @returns {function}
- */
+ */ 
+
 module.exports.palindrome = function palindrome(TestUtils) {
-  throw new Error('Not implemented'); // remove this line and create your solution
+
+function isPalindrome (str) {
+  let lowerStr = str.toLowerCase()
+  let palindrome = str.split('').reverse().join('');
+  return str === palindrome 
+}
+
+ return function (str) {
+  let lowerCase = str.toLowerCase()
+  let result = lowerCase.replace(/[^a-z0-9]/g, '');
+   return isPalindrome(result);
+ }
 };
