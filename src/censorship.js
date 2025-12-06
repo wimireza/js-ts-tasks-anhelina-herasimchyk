@@ -14,5 +14,12 @@
  * @returns {function}
  */
 module.exports.censorship = function censorship(forbidden) {
-  throw new Error('Not implemented'); // remove me and write a solution
+  return function (text) {
+    let censoredSentence = text;
+    for (let forbiddenWords of forbidden) {
+      const star = '*'.repeat(forbiddenWords.length);
+      censoredSentence = censoredSentence.replaceAll(forbiddenWords, star);
+    }
+    return censoredSentence;
+  };
 };

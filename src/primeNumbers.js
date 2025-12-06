@@ -4,5 +4,23 @@
  * @returns {function}
  */
 module.exports.primeNumbers = function primeNumbers(highestNumber) {
-  throw new Error('Not implemented'); // remove me and write a solution
+ return function primeNumbers(lowestNumber) {
+  let result = [];
+  if (lowestNumber > highestNumber) { 
+    return result;
+  }
+  for (let i = Math.max(lowestNumber, 2); i <= highestNumber; i++) {
+
+  let prime = true;
+  for (let j = 2; j <= Math.sqrt(i); j++) {
+
+    if (i % j === 0) {
+     prime = false;
+      break;
+ }
+ }
+  if (prime) result.push(i);
+ }
+   return result;
+    };
 };
