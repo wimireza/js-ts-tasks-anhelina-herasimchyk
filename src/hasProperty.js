@@ -8,4 +8,3 @@ module.exports.hasProperty = function hasProperty(object, prop) {
    return Object.prototype.hasOwnProperty.call(object, prop);
 };
 
-//5/7

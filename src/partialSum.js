@@ -12,14 +12,14 @@
  * @returns {Object}
  */
 module.exports.partialSum = function partialSum(arr) {
-  const result = [0]; 
-  let sum = 0;
+   const result = []; 
+    let sum = 0; 
 
-  for (let num of arr) {
-    sum += num;
-    result.push(sum);
-  }
+    
+    for (let i = 0; i < arr.length; i++) {
+        sum += arr[i];
+        result.push(sum); 
+    }
 
-  return result;
+    return result;
 };
-//0/7

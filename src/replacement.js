@@ -16,4 +16,3 @@ module.exports.replacement = function replacement(arr) {
     else return 4;
   });
 };
-//5/5

@@ -22,4 +22,3 @@ module.exports.maxCommonSub = function maxCommonSub(str1, str2) {
 
   return max;
 }
-//7/7

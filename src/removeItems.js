@@ -7,4 +7,3 @@
 module.exports.removeItems = function removeItems(arr, value) {
    return arr.filter(item => item !== value);
 };
-//5/8

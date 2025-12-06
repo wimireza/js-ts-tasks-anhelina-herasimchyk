@@ -7,4 +7,3 @@
   return new Set(arr).size;
 };
  
-// 6/6

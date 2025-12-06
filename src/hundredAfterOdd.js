@@ -15,4 +15,3 @@ module.exports.hundredAfterOdd = function hundredAfterOdd(arr) {
 
   return result;
 };
-//7/7

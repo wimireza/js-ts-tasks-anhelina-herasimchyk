@@ -24,4 +24,3 @@ module.exports.getMaximalSequence = function getMaximalSequence(arr) {
 
   return maxSeq;
 };
-//7/7
